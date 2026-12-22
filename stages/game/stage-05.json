@@ -1,0 +1,32 @@
+{
+  "name": "stage-05",
+  "schemaVersion": 1,
+  "simulationVersion": 1,
+  "layoutVersion": 2,
+  "startingVolley": 100,
+  "rows": 11,
+  "columns": 9,
+  "startingLines": [
+    ".    BL28 P33  BR31 TR33 P29  .    .    .",
+    "BR30 .    .    P28  TR33 P28  .    .    BL30",
+    ".    .    TL32 P31  .    P31  TR32 .    o",
+    "TL36 P33  BL35 .    .    .    .    o    .",
+    "P35  P33  BR33 BR35 TR33 .    .    o    o",
+    ".    .    P39  .    .    o    BR38 TL38 o"
+  ],
+  "lineSequence": [
+    "P39  P41  .    .    P37  .    P42  .    .",
+    ".    .    TR42 .    P40  P45  .    P37  .",
+    ".    .    TR42 .    P46  .    TL42 .    .",
+    "o    .    P49  o    P49  .    P49  .    .",
+    ".    P45  .    P47  o    P47  o    P45  .",
+    "o    TR46 .    P45  TR51 P45  .    TL46 .",
+    ".    .    .    .    o    P48  P51  P55  P48",
+    ".    TL54 .    .    P53  .    .    TR54 .",
+    ".    .    P53  P57  P52  BL58 .    .    .",
+    ".    .    .    P60  .    P51  .    TR50 .",
+    ".    .    P58  TL61 .    TR61 P58  .    .",
+    "P63  P56  P59  .    .    .    .    .    .",
+    "o    .    P62  TR59 P65  TL59 P62  o    ."
+  ]
+}

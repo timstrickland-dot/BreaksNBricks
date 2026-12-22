@@ -1,0 +1,24 @@
+{
+  "name": "test-triangles",
+  "schemaVersion": 1,
+  "simulationVersion": 1,
+  "layoutVersion": 1,
+  "startingVolley": 100,
+  "rows": 11,
+  "columns": 9,
+  "startingLines": [
+    "TL40 .    .    .    P50  .    .    .    TR40",
+    ".    BL30 .    .    .    .    .    BR30 .",
+    ".    .    TL60 P60  .    P60  TR60 .    .",
+    "BR20 .    .    .    .    .    .    .    BL20",
+    ".    .    .    TR50 .    TL50 .    .    .",
+    "P30  .    .    .    .    .    .    .    P30"
+  ],
+  "lineSequence": [
+    ".    TR40 .    .    BL40 .    .    TL40 .",
+    "BL30 .    .    .    .    .    .    .    BR30",
+    ".    .    P50  .    TR50 .    P50  .    .",
+    ".    TL20 .    .    .    .    .    TR20 .",
+    ".    .    .    BR60 .    BL60 .    .    ."
+  ]
+}

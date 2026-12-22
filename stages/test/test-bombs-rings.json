@@ -1,0 +1,24 @@
+{
+  "name": "test-bombs-rings",
+  "schemaVersion": 1,
+  "simulationVersion": 1,
+  "layoutVersion": 1,
+  "startingVolley": 100,
+  "rows": 11,
+  "columns": 9,
+  "startingLines": [
+    "P40  o    .    *r30 .    .    o    .    P40",
+    ".    .    P30  .    *x40 .    P30  .    .",
+    "o    .    .    .    .    .    .    .    o",
+    "P50  .    *c25 .    o    .    *s35 .    P50",
+    ".    .    .    P60  .    P60  .    .    .",
+    ".    o    .    .    .    .    .    o    ."
+  ],
+  "lineSequence": [
+    "P30  .    o    .    *r50 .    o    .    P30",
+    ".    *s20 .    .    .    .    .    *s20 .",
+    "o    .    .    P40  .    P40  .    .    o",
+    ".    .    *x60 .    .    .    *c60 .    .",
+    "P20  o    .    .    .    .    .    o    P20"
+  ]
+}

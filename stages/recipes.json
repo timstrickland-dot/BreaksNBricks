@@ -1,0 +1,14 @@
+{
+  "recipes": [
+    {"stage": 1, "subwayLine": 1, "startingLines": 6, "totalLines": 15, "bricksPerLine": [2, 4], "health": [8, 24], "ringsPerLine": [1, 2], "trianglePercent": 0, "bombPercent": 0, "bombShapes": [], "targetClosestApproach": [2, 3], "targetRandomWins": [3, 5]},
+    {"stage": 2, "subwayLine": 1, "startingLines": 6, "totalLines": 15, "bricksPerLine": [2, 4], "health": [12, 30], "ringsPerLine": [1, 2], "trianglePercent": 0, "bombPercent": 0, "bombShapes": [], "targetClosestApproach": [2, 3], "targetRandomWins": [3, 5]},
+    {"stage": 3, "subwayLine": 1, "startingLines": 6, "totalLines": 15, "bricksPerLine": [2, 4], "health": [16, 36], "ringsPerLine": [1, 2], "trianglePercent": 0, "bombPercent": 0, "bombShapes": [], "targetClosestApproach": [2, 3], "targetRandomWins": [3, 5]},
+    {"stage": 4, "subwayLine": 2, "startingLines": 6, "totalLines": 17, "bricksPerLine": [3, 5], "health": [20, 45], "ringsPerLine": [1, 2], "trianglePercent": 30, "bombPercent": 0, "bombShapes": [], "targetClosestApproach": [2, 3], "targetRandomWins": [2, 4]},
+    {"stage": 5, "subwayLine": 2, "startingLines": 6, "totalLines": 19, "bricksPerLine": [3, 5], "health": [30, 60], "ringsPerLine": [1, 2], "trianglePercent": 30, "bombPercent": 0, "bombShapes": [], "targetClosestApproach": [2, 3], "targetRandomWins": [2, 4]},
+    {"stage": 6, "subwayLine": 2, "startingLines": 6, "totalLines": 21, "bricksPerLine": [3, 5], "health": [40, 75], "ringsPerLine": [1, 2], "trianglePercent": 30, "bombPercent": 0, "bombShapes": [], "targetClosestApproach": [2, 3], "targetRandomWins": [2, 4]},
+    {"stage": 7, "subwayLine": 3, "startingLines": 6, "totalLines": 22, "bricksPerLine": [4, 6], "health": [35, 70], "ringsPerLine": [0, 1], "trianglePercent": 30, "bombPercent": 12, "bombShapes": ["row", "column"], "targetClosestApproach": [1, 2], "targetRandomWins": [1, 3]},
+    {"stage": 8, "subwayLine": 3, "startingLines": 6, "totalLines": 23, "bricksPerLine": [4, 6], "health": [47, 85], "ringsPerLine": [0, 1], "trianglePercent": 30, "bombPercent": 12, "bombShapes": ["row", "column"], "targetClosestApproach": [1, 2], "targetRandomWins": [1, 3]},
+    {"stage": 9, "subwayLine": 3, "startingLines": 6, "totalLines": 24, "bricksPerLine": [4, 6], "health": [59, 100], "ringsPerLine": [0, 1], "trianglePercent": 30, "bombPercent": 12, "bombShapes": ["row", "column", "cross", "square"], "targetClosestApproach": [1, 2], "targetRandomWins": [1, 3]},
+    {"stage": 10, "subwayLine": 3, "startingLines": 6, "totalLines": 25, "bricksPerLine": [4, 6], "health": [71, 115], "ringsPerLine": [0, 1], "trianglePercent": 30, "bombPercent": 12, "bombShapes": ["row", "column", "cross", "square"], "targetClosestApproach": [1, 2], "targetRandomWins": [1, 3]}
+  ]
+}

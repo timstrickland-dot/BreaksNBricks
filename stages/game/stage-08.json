@@ -1,0 +1,36 @@
+{
+  "name": "stage-08",
+  "schemaVersion": 1,
+  "simulationVersion": 1,
+  "layoutVersion": 2,
+  "startingVolley": 100,
+  "rows": 11,
+  "columns": 9,
+  "startingLines": [
+    ".    .    P43  BL43 BR43 BL43 P45  .    .",
+    "*r44 TR47 .    P46  o    P46  .    TL47 P44",
+    ".    .    *r52 .    P49  TL52 .    P52  o",
+    "o    P53  TL54 P54  .    P54  TR54 P53  .",
+    ".    P55  BR52 *r50 P49  P53  BR56 .    .",
+    "P59  o    .    .    P58  P51  .    TR54 ."
+  ],
+  "lineSequence": [
+    ".    .    .    P62  P57  TL53 P54  TR53 *r57",
+    "BL54 o    P61  .    BL58 .    .    .    P58",
+    ".    P56  .    P57  P57  P60  .    P63  P62",
+    "P68  .    P67  P64  .    P64  P67  .    P68",
+    ".    P59  P66  TL62 P62  *c67 .    .    o",
+    ".    BL63 .    P68  TL68 P70  .    .    P61",
+    ".    P67  P70  .    P62  TR68 .    .    P65",
+    "P71  BL67 .    .    .    o    .    BR67 P71",
+    ".    P72  P64  BL72 P75  *r64 .    .    o",
+    "P69  P73  .    .    .    P70  P77  .    P79",
+    ".    .    P75  o    .    BL80 P78  *r76 .",
+    "P73  .    .    .    P75  P69  .    .    P75",
+    "*r73 .    P80  .    P71  P72  P73  BR80 .",
+    ".    .    P83  *r72 P77  BL72 TL74 BR85 .",
+    "TR74 o    BR78 TL84 .    TR84 BL78 .    TL74",
+    "P78  P91  BR82 *r78 .    .    .    o    .",
+    "o    .    .    .    P92  *r81 P83  TL85 ."
+  ]
+}

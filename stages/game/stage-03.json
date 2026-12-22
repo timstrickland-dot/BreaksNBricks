@@ -1,0 +1,28 @@
+{
+  "name": "stage-03",
+  "schemaVersion": 1,
+  "simulationVersion": 1,
+  "layoutVersion": 2,
+  "startingVolley": 100,
+  "rows": 11,
+  "columns": 9,
+  "startingLines": [
+    "P15 .   .   .   .   .   .   .   P17",
+    ".   .   .   P16 P17 P17 .   .   .",
+    ".   .   P18 o   .   P17 o   P17 .",
+    ".   .   o   P22 P21 .   .   .   P18",
+    ".   P19 P21 .   .   .   P21 P19 o",
+    "P21 o   .   .   P23 .   P22 .   o"
+  ],
+  "lineSequence": [
+    ".   .   .   .   P22 P24 P23 P24 .",
+    "P25 .   .   .   .   .   .   P26 P26",
+    "P28 .   P26 .   .   .   P27 P27 .",
+    "o   .   P30 .   .   .   P30 .   .",
+    ".   P32 o   .   P33 .   .   P32 .",
+    ".   P33 .   o   P28 P30 .   .   .",
+    ".   .   P35 .   .   .   P35 .   o",
+    ".   .   o   .   o   .   P34 P33 P34",
+    ".   P37 .   .   P33 .   .   P37 ."
+  ]
+}

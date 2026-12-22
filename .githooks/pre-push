@@ -1,0 +1,8 @@
+#!/bin/sh
+# Runs the pre-push check on every push, and stops the push if it fails. A
+# convenience, not a security boundary: see the header of
+# scripts/pre-push-check.sh for what it misses. `git push --no-verify` skips it.
+# Enable once per clone with:
+#   git config core.hooksPath .githooks
+ROOT=$(git rev-parse --show-toplevel) || exit 1
+PRE_PUSH_STDIN=1 exec "$ROOT/scripts/pre-push-check.sh" "$@"

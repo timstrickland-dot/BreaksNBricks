@@ -1,0 +1,16 @@
+{
+  "name": "test-tiny",
+  "schemaVersion": 1,
+  "simulationVersion": 1,
+  "layoutVersion": 1,
+  "startingVolley": 100,
+  "rows": 11,
+  "columns": 9,
+  "startingLines": [
+    ".   .   P10 .   .   .   P10 .   .",
+    ".   o   .   .   TL8 .   .   o   ."
+  ],
+  "lineSequence": [
+    ".   .   .   *r5 .   .   .   .   ."
+  ]
+}

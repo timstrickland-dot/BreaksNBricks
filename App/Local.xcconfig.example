@@ -1,0 +1,4 @@
+// Copy this file to Local.xcconfig (which is gitignored) and fill it in to
+// build for a real device. The simulator build works without it.
+DEVELOPMENT_TEAM =
+PRODUCT_BUNDLE_IDENTIFIER = com.example.breaksnbricks

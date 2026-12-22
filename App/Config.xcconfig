@@ -1,0 +1,5 @@
+// Defaults for a fresh clone: no team, an example bundle ID. A Local.xcconfig
+// next to this file (see Local.xcconfig.example) overrides them.
+DEVELOPMENT_TEAM =
+PRODUCT_BUNDLE_IDENTIFIER = com.example.breaksnbricks
+#include? "Local.xcconfig"
