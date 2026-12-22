@@ -1,10 +1,14 @@
 # BreaksNBricks
 
-An original iPhone brick-breaker with a New York subway theme. It has its own levels and art, and it implements the mechanics of the brick-breaker genre.
+An original iPhone brick-breaker designed around a 1990s New York subway and hip hop vibe: a tiled station wall, a black station sign, bricks in amber and red, and stops counted up the street numbers. It has its own levels and art, and it implements the mechanics of the brick-breaker genre.
 
 Not affiliated with or endorsed by the MTA or any transit authority.
 
 **Status:** the 10 stops of version 1 are playable and frozen; stops 11 and beyond are not built. 244 package tests pass. It is not on the App Store.
+
+## Look and feel
+
+I designed the game around the look and attitude of 1990s New York: the subway and the hip hop of that era. The board is a dark tiled station wall. The header is a black sign with a thin white line along its top, a colored dot for the subway line, and the stop name in bold, like "10th St". The Release build uses the Warm palette: ambers, oranges and deep reds, with a yellow warning row at the bottom like a platform edge. Bricks change color as their numbers count down, rings are white and bombs are dark gray. It is inspired by the era and not copied from anything.
 
 ## How it plays
 
