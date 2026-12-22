@@ -4,6 +4,12 @@ An original iPhone brick-breaker designed around a 1990s New York subway and hip
 
 Not affiliated with or endorsed by the MTA or any transit authority.
 
+<p align="center">
+  <img src="docs/images/5th-st-balls-in-flight.png" width="280" alt="5th St: a volley of white balls hits numbered orange and red bricks, some of them triangles, with white rings to collect.">
+  &nbsp;&nbsp;
+  <img src="docs/images/8th-st-bomb-bricks.png" width="280" alt="8th St: numbered red, orange and amber bricks, dark gray bomb bricks and white rings, with a volley just launched.">
+</p>
+
 **Status:** the 10 stops of version 1 are playable and frozen; stops 11 and beyond are not built. 244 package tests pass. It is not on the App Store.
 
 ## Look and feel
